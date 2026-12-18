@@ -1,4 +1,4 @@
-FROM debian:stretch
+FROM debian:stretch@sha256:c5c5200ff1e9c73ffbf188b4a67eb1c91531b644856b4aefe86a58d2f0cb05be
 
 ENV INSIDE_DOCKER_CONTAINER 1
 
