@@ -1,4 +1,4 @@
-FROM debian:stretch
+FROM debian:bookworm@sha256:b67460dbc208490b4a9bc304fbf64bdbba683ac535343686e2fe5639eeffd9e6
 
 ENV INSIDE_DOCKER_CONTAINER 1
 
